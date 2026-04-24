@@ -1,7 +1,7 @@
 # Pages
 
 ### Buildings
-* [Industry](home)
+* [Industry](industry)
 * [Commercial](commercial)
 * [Government](government)
 * [Residential](residential)
