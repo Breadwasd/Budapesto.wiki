@@ -1,9 +1,1 @@
-# Welcome to the Budapesto wiki!
-
-awdasd
-awdas
-dwa
-sd
-wa
-sd
-awads
+# Welcome to the Budapesto wiki!s
