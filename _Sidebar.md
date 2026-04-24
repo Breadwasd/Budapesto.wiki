@@ -1,10 +1,10 @@
 # Pages
 
 ### Buildings
-* Industry
-* Commercial
-* Residential
-* Government
+* [Industry](url)
+* [Commercial](url)
+* [Governent](url)
+* [Residential](url)
 
 ### Lore
 
