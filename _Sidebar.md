@@ -1,7 +1,7 @@
 # Pages
 
-## Buildings
+### Buildings
 * Industry
 
-## Lore
+### Lore
 
