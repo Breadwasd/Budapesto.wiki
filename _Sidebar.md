@@ -1,1 +1,7 @@
-wasd
+# Pages
+
+## Buildings
+* Industry
+
+## Lore
+
