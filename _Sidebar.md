@@ -2,9 +2,9 @@
 
 ### Buildings
 * [Industry](home)
-* [Commercial](pen)
-* [Governent](url)
-* [Residential](url)
+* [Commercial](commercial)
+* [Government](government)
+* [Residential](residential)
 
 ### Lore
 
