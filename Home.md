@@ -1,1 +1,1 @@
-# Welcome to the Budapesto wikis
+# Welcome to the Budapesto wiki
