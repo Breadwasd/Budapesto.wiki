@@ -1,5 +1,3 @@
 # Welcome to the Budapesto wiki
 
-<img width="607" height="759" alt="Layer 2" src="https://github.com/user-attachments/assets/599234ab-c187-4320-88d8-5bd2a68cff1d" />
-
-
+<img width="200" height="281" alt="Layer 2" src="https://github.com/user-attachments/assets/12c5673a-6be5-41ef-98b8-30db067de270" />
