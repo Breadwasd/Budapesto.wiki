@@ -1,3 +1,3 @@
 # Government Buildings
 
-* [Old Parliament Building](Old_Parliament_Building)
+* [Old Parliament Building](Old-Parliament-Building)
