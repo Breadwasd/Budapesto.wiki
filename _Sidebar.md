@@ -2,10 +2,10 @@
 # Pages
 
 ### Buildings
-* [Industry](industry)
-* [Commercial](commercial)
 * [Government](government)
 * [Societal](societal)
+* [Industry](industry)
+* [Commercial](commercial)
 * [Residential](residential)
 
 ### Lore
