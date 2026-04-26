@@ -5,8 +5,8 @@
 * [Industry](industry)
 * [Commercial](commercial)
 * [Government](government)
-* [Residential](residential)
 * [Societal](societal)
+* [Residential](residential)
 
 ### Lore
 
