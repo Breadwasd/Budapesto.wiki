@@ -11,10 +11,12 @@
 **4. Impact**
 
 ## Overview
+One of the oldest buildings in Budapesto, the old parliament now is unused and inaccessible to the public. The Old Parliament was home to the operations of The Old Council (link needed) ran by the four chancellors, who debated the issues and decided on the policy and law of the newly established Republic of Budapesto (link needed). 
 
+It's abandonment was due to the the consolidation of power by one of the four chancellors who would eventually become the president of Budapesto and then go on to request the construction the new Parliament Building (link needed) where Budapesto's parliamentary operations occur. 
 
 ## Architecture
-
+The architecture of the Old Parliament Building was foundational to what inspired the Federalist (link needed) style to which inspired the future construction of many Budapesto's eastern district and government buildings. It's construction consists of
 
 ## History
 
