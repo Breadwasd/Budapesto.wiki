@@ -1,2 +1,2 @@
 # Commercial Buildings
-* [Dale's Attire](Dales Attire)
+* [Dale's Attire](Dales-Attire)
