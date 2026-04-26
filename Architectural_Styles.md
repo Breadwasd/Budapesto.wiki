@@ -12,6 +12,8 @@
 
 * [Levictican](levictican)
 
+* [Neo-Federalist](neo-federalist)
+
 * [Neo-Riverian](neo-riverian)
 
 * [Neo-Whisky](neo-whisky)
