@@ -7,3 +7,4 @@
 ## [Commercial Buildings](commercial)
 ## [Government Buildings](government)
 ## [Societal Buildings](societal)
+## [Residential Buildings](residential)
