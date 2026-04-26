@@ -24,4 +24,4 @@ During the start of the Republic Era The Old Parliament Building's construction 
 It's abandonment was due to the the consolidation of power by one of the four chancellors who would eventually become the president of Budapesto and then go on to request the construction the new Parliament Building (link needed) where Budapesto's parliamentary operations occur. 
 
 ## Impact
-Though in it's current state it's impact is limited, it's formation and operation was critical for the 
+Though in it's current state it's impact is limited, it's formation and operation was foundational for the modern political system Budapesto uses now. 
