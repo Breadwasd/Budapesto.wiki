@@ -21,7 +21,7 @@ The Old Parliament's location is possibly the site of the beginning of the settl
 
 During the start of the Republic Era The Old Parliament Building's construction was relatively amateur as many of the people who rebuilt Budapesto after the collapse of the Kingdom of Budapesto (link needed) were untrained and inexperienced. 
 
-It's abandonment was due to the the consolidation of power by one of the four chancellors who would eventually become the president of Budapesto and then go on to request the construction the new Parliament Building (link needed) where Budapesto's parliamentary operations occur. 
+Its abandonment was due to the the consolidation of power by one of the four chancellors who would eventually become the president of Budapesto and then go on to request the construction the new Parliament Building (link needed) where Budapesto's parliamentary operations occur. 
 
 ## Impact
 Though in its current state its impact is limited, the building's formation and operation was foundational for the modern political system of Budapesto.
