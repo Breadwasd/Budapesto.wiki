@@ -6,6 +6,7 @@
 * [Commercial](commercial)
 * [Government](government)
 * [Residential](residential)
+* [Religious](religious)
 
 ### Lore
 
