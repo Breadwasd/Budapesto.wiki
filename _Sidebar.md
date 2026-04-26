@@ -11,6 +11,6 @@
 ### Lore
 
 ### Miscellaneous
-* [Architectural Styles](architectural styles)
+* [Architectural Styles](Architectural Styles)
 * [Books and other Texts](books and other texts)
 
