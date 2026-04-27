@@ -8,7 +8,7 @@
 * [Commercial](commercial)
 * [Residential](residential)
 
-### Factions
+### World
 
 ### Lore
 
