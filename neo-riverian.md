@@ -1,3 +1,3 @@
 # Neo-Riverian
 
-The new architectural style of the High class sector of Rivero, drawing upon principles of neoclassicalism whilst also incorporating renaissance and baroque elements. A common sight in the High class sector and CBD of Rivero, buildings are made to reflect the area's wealth and shared imperial history with Budapesto whilst remaining distinct from its twin city. Often described as ‘Grand’ and ‘visually dominating’
+The new architectural style of the high class and business sector of Rivero, drawing upon principles of neoclassicalism whilst also incorporating renaissance and baroque elements. A common sight in the High class sector and CBD of Rivero, buildings are made to reflect the area's wealth and shared imperial history with Budapesto whilst remaining distinct from its twin city. Often described as ‘Grand’ and ‘visually dominating’
