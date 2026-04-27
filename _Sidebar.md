@@ -8,6 +8,8 @@
 * [Commercial](commercial)
 * [Residential](residential)
 
+### Factions
+
 ### Lore
 
 ### Miscellaneous
