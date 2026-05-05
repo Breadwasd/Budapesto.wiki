@@ -9,6 +9,7 @@
 * [Residential](residential)
 
 ### World
+* [Republic of Budapesto](republic_of_budapesto)
 
 ### Lore
 
